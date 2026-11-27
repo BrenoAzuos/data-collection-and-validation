@@ -26,7 +26,6 @@ ID| Business Name| Category| Address| Validation
 002| Green Pharmacy| Pharmacy| Oak Avenue, 45| Valid
 003| City Restaurant| Restaurant| Missing| Incomplete
 004| Blue Store| Retail| Main Street, 120| Needs Review
-
 Validation Criteria
 
 1. Completeness: Are all required fields available?
